@@ -7,57 +7,171 @@
     <title>My Daily 3 | Spiritual Routine</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
 </head>
-<body>
-  <main>
-    <img class="logo" src="bible.png" alt="icon of an open bible">
-    <section class="section-top">
-      <h1>My Daily Spiritual Routine</h1>
-    </section>
+<body class="bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 min-h-screen">
+  <main class="container mx-auto px-4 py-8 max-w-5xl">
+    <!-- Header Section -->
+    <div class="text-center mb-12">
+      <img class="mx-auto w-20 h-20 mb-6 drop-shadow-lg" src="bible.png" alt="icon of an open bible">
+      <h1 class="text-5xl font-bold text-gray-800 mb-3 tracking-tight">My Daily Spiritual Routine</h1>
+      <p class="text-gray-600 text-lg">Build your faith through daily practice and reflection</p>
+    </div>
 
-    <section class="section-reading">
-      <h2>Bible Reading - 30 Minutes</h2>
-      <ul>
-        <li><strong>Monday:</strong> “Action Packed History” (Genesis - Esther)</li>
-        <li><strong>Tuesday:</strong> “Jesus life and teaching (Matthew - John)</li>
-        <li><strong>Wednesday:</strong> “Early Christianity” (Acts)</li>
-        <li><strong>Thursday:</strong> “Prophecy | Moral Guidance" (Isaiah - Malachi, Revelation)</li>
-        <li><strong>Friday:</strong> “Poetry & Song” (Job, Psalms, Song of Solomon)</li>
-        <li><strong>Saturday:</strong> “Wisdom for living” (Proverbs, Ecclesiastes)</li>
-        <li><strong>Sunday:</strong> “Letters to the Christian Congregation” (Romans - Jude)</li>
-      </ul>
-    </section>
+    <!-- Cards Container -->
+    <div class="space-y-8">
 
-    <section class="section-quality">
-      <h2>Christian Qualities - 15 Minutes</h2>
-      <ul>
-        <li><strong>Monday:</strong> Joy, Love, Integrity</li>
-        <li><strong>Tuesday:</strong> Patience, Mildness</li>
-        <li><strong>Wednesday:</strong> Peace, Honesty, Long-suffering</li>
-        <li><strong>Thursday:</strong> Kindness, Humility, Courage</li>
-        <li><strong>Friday:</strong> Goodness, Forgiveness, Mercy</li>
-        <li><strong>Saturday:</strong> Self-Control, Endurance</li>
-        <li><strong>Sunday:</strong> Faith, Loyalty, Tact | Gentleness</li>
-      </ul>
-    </section>
+      <!-- Bible Reading Section -->
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-amber-100 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-amber-500 to-orange-500 px-8 py-6">
+          <h2 class="text-3xl font-bold text-white flex items-center gap-3">
+            <span class="text-4xl">📖</span>
+            Bible Reading
+            <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">30 Minutes</span>
+          </h2>
+        </div>
+        <ul class="px-8 py-6 space-y-4">
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Monday:</span>
+            <span class="text-gray-700">"Action Packed History" (Genesis - Esther)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Tuesday:</span>
+            <span class="text-gray-700">"Jesus life and teaching" (Matthew - John)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Wednesday:</span>
+            <span class="text-gray-700">"Early Christianity" (Acts)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Thursday:</span>
+            <span class="text-gray-700">"Prophecy | Moral Guidance" (Isaiah - Malachi, Revelation)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Friday:</span>
+            <span class="text-gray-700">"Poetry & Song" (Job, Psalms, Song of Solomon)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Saturday:</span>
+            <span class="text-gray-700">"Wisdom for living" (Proverbs, Ecclesiastes)</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
+            <span class="font-bold text-amber-700 min-w-[100px]">Sunday:</span>
+            <span class="text-gray-700">"Letters to the Christian Congregation" (Romans - Jude)</span>
+          </li>
+        </ul>
+      </section>
 
-    <section class="section-imitate">
-      <h2>Imitate Their Faith - 15 Minutes</h2>
-      <ul>
-        <li><strong>Monday:</strong> Noah, Joseph</li>
-        <li><strong>Tuesday:</strong> Abraham, Moses</li>
-        <li><strong>Wednesday:</strong> Peter, Paul</li>
-        <li><strong>Thursday:</strong> Jeremiah, Isaiah</li>
-        <li><strong>Friday:</strong> Elijah, David, Samuel, Jonah</li>
-        <li><strong>Saturday:</strong> Abigail, Martha, Esther, Mary, Ruth, Hannah, Deborah, Rahab, Rebekah, Sarah</li>
-        <li><strong>Sunday:</strong> Timothy, Modern Day Examples</li>
-      </ul>
-    </section>
+      <!-- Christian Qualities Section -->
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-rose-100 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-rose-500 to-pink-500 px-8 py-6">
+          <h2 class="text-3xl font-bold text-white flex items-center gap-3">
+            <span class="text-4xl">💝</span>
+            Christian Qualities
+            <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">15 Minutes</span>
+          </h2>
+        </div>
+        <ul class="px-8 py-6 space-y-4">
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Monday:</span>
+            <span class="text-gray-700">Joy, Love, Integrity</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Tuesday:</span>
+            <span class="text-gray-700">Patience, Mildness</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Wednesday:</span>
+            <span class="text-gray-700">Peace, Honesty, Long-suffering</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Thursday:</span>
+            <span class="text-gray-700">Kindness, Humility, Courage</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Friday:</span>
+            <span class="text-gray-700">Goodness, Forgiveness, Mercy</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Saturday:</span>
+            <span class="text-gray-700">Self-Control, Endurance</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
+            <span class="font-bold text-rose-700 min-w-[100px]">Sunday:</span>
+            <span class="text-gray-700">Faith, Loyalty, Tact | Gentleness</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Imitate Their Faith Section -->
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-blue-100 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-blue-500 to-indigo-500 px-8 py-6">
+          <h2 class="text-3xl font-bold text-white flex items-center gap-3">
+            <span class="text-4xl">⭐</span>
+            Imitate Their Faith
+            <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">15 Minutes</span>
+          </h2>
+        </div>
+        <ul class="px-8 py-6 space-y-4">
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Monday:</span>
+            <span class="text-gray-700">Noah, Joseph</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Tuesday:</span>
+            <span class="text-gray-700">Abraham, Moses</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Wednesday:</span>
+            <span class="text-gray-700">Peter, Paul</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Thursday:</span>
+            <span class="text-gray-700">Jeremiah, Isaiah</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Friday:</span>
+            <span class="text-gray-700">Elijah, David, Samuel, Jonah</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Saturday:</span>
+            <span class="text-gray-700">Abigail, Martha, Esther, Mary, Ruth, Hannah, Deborah, Rahab, Rebekah, Sarah</span>
+          </li>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+            <span class="font-bold text-blue-700 min-w-[100px]">Sunday:</span>
+            <span class="text-gray-700">Timothy, Modern Day Examples</span>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- Total Time Badge -->
+    <div class="text-center mt-12 mb-8">
+      <div class="inline-block bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-8 py-4 rounded-full shadow-lg">
+        <p class="text-sm font-medium uppercase tracking-wide">Total Daily Time</p>
+        <p class="text-4xl font-bold">60 Minutes</p>
+      </div>
+    </div>
+
   </main>
-  <footer>
-    <a href="https://www.flaticon.com/free-icons/bible" title="bible icons">Bible icons created by Freepik - Flaticon</a>
+
+  <footer class="text-center py-8 text-gray-500 text-sm">
+    <a href="https://www.flaticon.com/free-icons/bible" title="bible icons" class="hover:text-gray-700 transition-colors">
+      Bible icons created by Freepik - Flaticon
+    </a>
   </footer>
 </body>
 </html>
