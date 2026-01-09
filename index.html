@@ -16,141 +16,159 @@
             fontFamily: {
               sans: ['Inter', 'sans-serif'],
             },
+            colors: {
+              'fall-cream': '#FDF6E3',
+              'fall-peach': '#FFE5CC',
+              'fall-orange': '#D97706',
+              'fall-rust': '#C2410C',
+              'fall-burgundy': '#881337',
+              'fall-wine': '#9F1239',
+              'forest-green': '#15803D',
+              'sage-green': '#86EFAC',
+              'navy': '#1E3A8A',
+              'navy-dark': '#1E293B',
+            }
           }
         }
       }
     </script>
 </head>
-<body class="bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 min-h-screen">
+<body class="bg-gradient-to-br from-fall-cream via-fall-peach to-orange-50 min-h-screen">
   <main class="container mx-auto px-4 py-8 max-w-5xl">
     <!-- Header Section -->
     <div class="text-center mb-12">
       <img class="mx-auto w-20 h-20 mb-6 drop-shadow-lg" src="bible.png" alt="icon of an open bible">
-      <h1 class="text-5xl font-bold text-gray-800 mb-3 tracking-tight">My Daily Spiritual Routine</h1>
-      <p class="text-gray-600 text-lg">Build your faith through daily practice and reflection</p>
+      <h1 class="text-5xl font-bold text-navy-dark mb-3 tracking-tight">My Daily Spiritual Routine</h1>
+      <p class="text-gray-700 text-lg">Build your faith through daily practice and reflection</p>
     </div>
 
     <!-- Cards Container -->
     <div class="space-y-8">
 
       <!-- Bible Reading Section -->
-      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-amber-100 hover:shadow-2xl transition-shadow duration-300">
-        <div class="bg-gradient-to-r from-amber-500 to-orange-500 px-8 py-6">
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-orange-200 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-fall-orange to-fall-rust px-8 py-6">
           <h2 class="text-3xl font-bold text-white flex items-center gap-3">
-            <span class="text-4xl">📖</span>
+            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19 2H6c-1.206 0-3 .799-3 3v14c0 2.201 1.794 3 3 3h15v-2H6.012C5.55 19.988 5 19.805 5 19s.55-.988 1.012-1H21V4c0-1.103-.897-2-2-2zm0 14H5V5c0-.806.55-.988 1-1h13v12z"/>
+            </svg>
             Bible Reading
             <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">30 Minutes</span>
           </h2>
         </div>
         <ul class="px-8 py-6 space-y-4">
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Monday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Monday:</span>
             <span class="text-gray-700">"Action Packed History" (Genesis - Esther)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Tuesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Tuesday:</span>
             <span class="text-gray-700">"Jesus life and teaching" (Matthew - John)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Wednesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Wednesday:</span>
             <span class="text-gray-700">"Early Christianity" (Acts)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Thursday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Thursday:</span>
             <span class="text-gray-700">"Prophecy | Moral Guidance" (Isaiah - Malachi, Revelation)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Friday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Friday:</span>
             <span class="text-gray-700">"Poetry & Song" (Job, Psalms, Song of Solomon)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Saturday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Saturday:</span>
             <span class="text-gray-700">"Wisdom for living" (Proverbs, Ecclesiastes)</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-amber-50 transition-colors">
-            <span class="font-bold text-amber-700 min-w-[100px]">Sunday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-orange-50 transition-colors">
+            <span class="font-bold text-fall-rust min-w-[100px]">Sunday:</span>
             <span class="text-gray-700">"Letters to the Christian Congregation" (Romans - Jude)</span>
           </li>
         </ul>
       </section>
 
       <!-- Christian Qualities Section -->
-      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-rose-100 hover:shadow-2xl transition-shadow duration-300">
-        <div class="bg-gradient-to-r from-rose-500 to-pink-500 px-8 py-6">
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-red-200 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-fall-burgundy to-fall-wine px-8 py-6">
           <h2 class="text-3xl font-bold text-white flex items-center gap-3">
-            <span class="text-4xl">💝</span>
+            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.16 5A6.29 6.29 0 0 0 12 4.36a6.27 6.27 0 0 0-8.16 9.48l6.21 6.22a2.78 2.78 0 0 0 3.9 0l6.21-6.22a6.27 6.27 0 0 0 0-8.84zm-1.41 7.46-6.21 6.21a.76.76 0 0 1-1.08 0l-6.21-6.24a4.29 4.29 0 0 1 0-6 4.27 4.27 0 0 1 6 0 1 1 0 0 0 1.42 0 4.27 4.27 0 0 1 6 0 4.29 4.29 0 0 1 .08 6.03z"/>
+            </svg>
             Christian Qualities
             <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">15 Minutes</span>
           </h2>
         </div>
         <ul class="px-8 py-6 space-y-4">
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Monday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Monday:</span>
             <span class="text-gray-700">Joy, Love, Integrity</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Tuesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Tuesday:</span>
             <span class="text-gray-700">Patience, Mildness</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Wednesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Wednesday:</span>
             <span class="text-gray-700">Peace, Honesty, Long-suffering</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Thursday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Thursday:</span>
             <span class="text-gray-700">Kindness, Humility, Courage</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Friday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Friday:</span>
             <span class="text-gray-700">Goodness, Forgiveness, Mercy</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Saturday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Saturday:</span>
             <span class="text-gray-700">Self-Control, Endurance</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-rose-50 transition-colors">
-            <span class="font-bold text-rose-700 min-w-[100px]">Sunday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-red-50 transition-colors">
+            <span class="font-bold text-fall-wine min-w-[100px]">Sunday:</span>
             <span class="text-gray-700">Faith, Loyalty, Tact | Gentleness</span>
           </li>
         </ul>
       </section>
 
       <!-- Imitate Their Faith Section -->
-      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-blue-100 hover:shadow-2xl transition-shadow duration-300">
-        <div class="bg-gradient-to-r from-blue-500 to-indigo-500 px-8 py-6">
+      <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-green-200 hover:shadow-2xl transition-shadow duration-300">
+        <div class="bg-gradient-to-r from-forest-green to-emerald-600 px-8 py-6">
           <h2 class="text-3xl font-bold text-white flex items-center gap-3">
-            <span class="text-4xl">⭐</span>
+            <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27z"/>
+            </svg>
             Imitate Their Faith
             <span class="text-xl font-normal ml-auto bg-white/20 px-4 py-1 rounded-full">15 Minutes</span>
           </h2>
         </div>
         <ul class="px-8 py-6 space-y-4">
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Monday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Monday:</span>
             <span class="text-gray-700">Noah, Joseph</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Tuesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Tuesday:</span>
             <span class="text-gray-700">Abraham, Moses</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Wednesday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Wednesday:</span>
             <span class="text-gray-700">Peter, Paul</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Thursday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Thursday:</span>
             <span class="text-gray-700">Jeremiah, Isaiah</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Friday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Friday:</span>
             <span class="text-gray-700">Elijah, David, Samuel, Jonah</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Saturday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Saturday:</span>
             <span class="text-gray-700">Abigail, Martha, Esther, Mary, Ruth, Hannah, Deborah, Rahab, Rebekah, Sarah</span>
           </li>
-          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-blue-50 transition-colors">
-            <span class="font-bold text-blue-700 min-w-[100px]">Sunday:</span>
+          <li class="flex items-start gap-4 p-4 rounded-lg hover:bg-green-50 transition-colors">
+            <span class="font-bold text-forest-green min-w-[100px]">Sunday:</span>
             <span class="text-gray-700">Timothy, Modern Day Examples</span>
           </li>
         </ul>
@@ -160,7 +178,7 @@
 
     <!-- Total Time Badge -->
     <div class="text-center mt-12 mb-8">
-      <div class="inline-block bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-8 py-4 rounded-full shadow-lg">
+      <div class="inline-block bg-gradient-to-r from-navy to-blue-900 text-white px-8 py-4 rounded-full shadow-lg">
         <p class="text-sm font-medium uppercase tracking-wide">Total Daily Time</p>
         <p class="text-4xl font-bold">60 Minutes</p>
       </div>
